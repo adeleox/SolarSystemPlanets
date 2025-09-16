@@ -1,0 +1,52 @@
+header {
+  width: 100%;
+  background: linear-gradient(90deg, #0d1b2a, #1b263b, #415a77);
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+header::before,
+header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+  animation: moveStars 60s linear infinite;
+  opacity: 0.4;
+  filter: brightness(2);
+  z-index: -1;
+}
+
+header::after {
+  animation-duration: 120s;
+  opacity: 0.2;
+}
+
+@keyframes moveStars {
+  from {
+    transform: translate(0, 0);
+  }
+
+  to {
+    transform: translate(-500px, -500px);
+  }
+}
+
+header p {
+  margin: 5px 0;
+}
+
+body {
+  margin: 0;
+  padding-top: 80px;
+  background-color: #0d1b2a;
+  color: #eee;
+}

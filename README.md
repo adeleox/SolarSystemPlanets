@@ -1,59 +1,44 @@
-# DataBinding
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.2.
+# Solar System Planets Angular Project
 
-## Development server
+## Overview
+This project is a **responsive Angular application** that displays all **8 planets of our Solar System** in a visually appealing grid. Each planet card includes an **image** and its **name**, and users can interact with the cards.
 
-To start a local development server, run:
+## Features
 
-```bash
-ng serve
-```
+### Responsive Grid Layout
+- 4 cards per row on large screens.
+- 2 cards per row on medium screens.
+- 1 card per row on small screens.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Interactive Cards
+- Clicking a card highlights it with a **glow effect**.
+- Hovering over a card changes the title color for visual feedback.
 
-## Code scaffolding
+### Background Image
+- Main section has a custom background image.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Fixed Header
+- Page title remains visible at all times while scrolling.
 
-```bash
-ng generate component component-name
-```
+## Technologies Used
+- Angular (Standalone Components)  
+- TypeScript  
+- HTML5 & CSS3  
+- CSS Grid and Flexbox  
+- CSS Effects (Hover, Glow)  
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Project Structure
 
-```bash
-ng generate --help
-```
 
-## Building
+src/
+├─ components/
+│  ├─ header/        #  header component
+│  ├─ main/          # Main component with planets grid
+component
+│  ├─ footer/         # footer component 
+├─ assets/
+│  ├─ planets/       # Images for all 8 planets
+│  ├─ background.png # Background image
 
-To build the project run:
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
