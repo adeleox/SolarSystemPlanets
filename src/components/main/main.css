@@ -1,20 +1,21 @@
-main {
-  margin-top: 80px;
-  padding: 20px;
+.search-container {
+  text-align: center;
+  margin: 20px 0;
+}
 
-  background-image: url('/background.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-
-  min-height: calc(100vh - 80px); /* Adjusting for header height */
+.search-container input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 30px;
-  padding: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
 }
 
 .card {
@@ -43,11 +44,10 @@ main {
 }
 
 .card.active {
-  box-shadow: 0 0 25px 10px #1a6ed4e6;
+  box-shadow: 0 0 25px 10px rgba(255, 255, 255, 0.9);
   transform: scale(1.05);
 }
 
 .card:hover h3 {
   color: #ffd700;
 }
-

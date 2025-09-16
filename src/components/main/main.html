@@ -1,14 +1,15 @@
+<div class="search-container">
+  <input type="text" placeholder="Search planet..." [(ngModel)]="searchTerm"/>
+</div>
+
 <div class="grid">
-  @for (planet of planets; track $index) {
-      <div
+  <div
     class="card"
+    *ngFor="let planet of filteredPlanets"
     [class.active]="selectedPlanet === planet.name"
     (click)="selectPlanet(planet.name)"
   >
     <img [src]="planet.img" [alt]="planet.name" />
     <h3>{{ planet.name }}</h3>
   </div>
-
-  }
-  </div>
-
+</div>

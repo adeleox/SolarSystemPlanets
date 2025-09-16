@@ -1,10 +1,13 @@
 import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-main',
-  imports: [],
+  standalone: true,
+  imports: [CommonModule, FormsModule],
   templateUrl: './main.html',
-  styleUrl: './main.css',
+  styleUrls: ['./main.css'],
 })
 export class Main {
   planets = [
@@ -18,10 +21,15 @@ export class Main {
     { name: 'Neptune', img: '/neptune.webp' },
   ];
 
+  searchTerm: string = '';
   selectedPlanet: string | null = null;
 
   selectPlanet(planet: string) {
     this.selectedPlanet = planet;
   }
-}
 
+  get filteredPlanets() {
+    if (!this.searchTerm) return this.planets;
+    return this.planets.filter((p) => p.name.toLowerCase().includes(this.searchTerm.toLowerCase()));
+  }
+}
